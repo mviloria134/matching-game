@@ -18,6 +18,11 @@ button {
     cursor: pointer;
 }
 
+button:enabled:hover {
+    background-color: orange;
+    color: white;
+}
+
 .game-status {
     background-color: rgb(30, 31, 34);
     display: flex;
@@ -96,10 +101,6 @@ ul.card-container {
             height: 100%;
             flex: 1;
         }
-    }
-    
-    button:enabled:hover {
-        background-color: orange;
     }
 
     .card.matched {
