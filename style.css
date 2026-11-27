@@ -34,17 +34,14 @@ button:enabled:hover {
     font-size: min(1.5rem + 0.5vh, 2rem);
     text-transform: uppercase;
     letter-spacing: 0.1rem;
-
-    flex: 1;
 }
 
 .play-area {
     display: flex;
     justify-content: center;
     align-items: center;
-    /* height: 100vh; */
     width: 100vw;
-    flex: 2;
+    flex: 1;
 
     position: relative;
 }
@@ -79,11 +76,15 @@ button:enabled:hover {
 ul.card-container {
     list-style: none;
     width: 100%;
-    padding: 2rem;
+    height: 100%;
+    padding: 2.5rem;
+
+    max-width: 500px;
+    max-height: 700px;
 
     display: grid;
-    grid-template-columns: repeat(4, minmax(100px, 1fr));
-    grid-auto-rows: 150px;
+    grid-template-columns: repeat(auto-fit, minmax(75px, 1fr));
+    grid-template-rows: repeat(auto-fit, minmax(100px, 1fr));
     gap: 1rem;
 
     .card {
@@ -98,9 +99,14 @@ ul.card-container {
         padding: 1rem;
         
         img {
-            height: 100%;
-            flex: 1;
+            width: 50px;
+            height: 50px;
         }
+    }
+
+    button:enabled:hover {
+        background-color: orange;
+        color: white;
     }
 
     .card.matched {
